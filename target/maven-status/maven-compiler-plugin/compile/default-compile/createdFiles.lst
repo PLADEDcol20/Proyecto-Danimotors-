@@ -1,0 +1,4 @@
+com\danimotors\controller\MotoController.class
+com\danimotors\DanimotorsApplication.class
+com\danimotors\repository\MotoRepository.class
+com\danimotors\model\Moto.class
