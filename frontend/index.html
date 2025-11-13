@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANIMOTORS - Concesionario de Motos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER CON COLOR VERDE #1DD323 -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"> DANIMOTORS</h1>
+            <p class="slogan">Tu concesionario de confianza</p>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main">
+        <div class="container">
+            <!-- SECCIÓN DE AGREGAR MOTO -->
+            <section class="form-section">
+                <h2>➕ Agregar Nueva Moto</h2>
+                <form id="motoForm" class="moto-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="marca">Marca:</label>
+                            <input type="text" id="marca" required placeholder="Ej: Yamaha">
+                        </div>
+                        <div class="form-group">
+                            <label for="modelo">Modelo:</label>
+                            <input type="text" id="modelo" required placeholder="Ej: MT-07">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="precio">Precio ($):</label>
+                            <input type="number" id="precio" required placeholder="Ej: 25000000">
+                        </div>
+                        <div class="form-group">
+                            <label for="cilindraje">Cilindraje (cc):</label>
+                            <input type="number" id="cilindraje" required placeholder="Ej: 689">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Guardar Moto</button>
+                </form>
+            </section>
+
+            <!-- SECCIÓN DE BÚSQUEDA -->
+            <section class="search-section">
+                <h2>🔍 Buscar Motos</h2>
+                <div class="search-options">
+                    <input type="text" id="searchMarca" placeholder="Buscar por marca...">
+                    <button onclick="buscarPorMarca()" class="btn btn-secondary">Buscar</button>
+                    <button onclick="cargarTodasMotos()" class="btn btn-secondary">Ver Todas</button>
+                </div>
+            </section>
+
+            <!-- SECCIÓN DE LISTA DE MOTOS -->
+            <section class="motos-section">
+                <h2>📋 Inventario de Motos</h2>
+                <div id="loading" class="loading">Cargando motos...</div>
+                <div id="motosList" class="motos-grid">
+                    <!-- Aquí se cargarán las motos dinámicamente -->
+                </div>
+                <div id="noMotos" class="no-motos" style="display: none;">
+                    <p>No hay motos en el inventario. ¡Agrega la primera!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- MODAL PARA EDITAR MOTO -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>✏️ Editar Moto</h2>
+            <form id="editForm">
+                <input type="hidden" id="editId">
+                <div class="form-group">
+                    <label for="editMarca">Marca:</label>
+                    <input type="text" id="editMarca" required>
+                </div>
+                <div class="form-group">
+                    <label for="editModelo">Modelo:</label>
+                    <input type="text" id="editModelo" required>
+                </div>
+                <div class="form-group">
+                    <label for="editPrecio">Precio:</label>
+                    <input type="number" id="editPrecio" required>
+                </div>
+                <div class="form-group">
+                    <label for="editCilindraje">Cilindraje:</label>
+                    <input type="number" id="editCilindraje" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Actualizar Moto</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

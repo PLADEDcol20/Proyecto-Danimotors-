@@ -1,0 +1,258 @@
+/* ===== ESTILOS GENERALES - DANIMOTORS EMPRESARIAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primario: #1DD323;
+    --color-primario-oscuro: #17A81C;
+    --color-secundario: #2C3E50;
+    --color-fondo: #FFFFFF;
+    --color-borde: #E0E0E0;
+    --color-texto: #2C3E50;
+    --color-exito: #28a745;
+    --color-peligro: #dc3545;
+    --color-advertencia: #ffc107;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== CONTENEDOR GENERAL ===== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background: var(--color-secundario);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    border-bottom: 5px solid var(--color-primario);
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-primario);
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+.slogan {
+    font-size: 1.2rem;
+    color: #f1f1f1;
+    font-weight: 400;
+    margin-top: 0.5rem;
+}
+
+/* ===== SECCIÓN PRINCIPAL ===== */
+.main {
+    background: var(--color-fondo);
+    margin: 2.5rem auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    overflow: hidden;
+    max-width: 1200px;
+}
+
+/* ===== TÍTULOS DE SECCIÓN ===== */
+.section {
+    padding: 2.5rem;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.section h2 {
+    color: var(--color-secundario);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--color-primario);
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+/* ===== FORMULARIO ===== */
+.moto-form {
+    background: #f9f9f9;
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid var(--color-borde);
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 250px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    color: var(--color-secundario);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid var(--color-borde);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 5px rgba(29, 211, 35, 0.3);
+}
+
+/* ===== BOTONES ===== */
+.btn {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--color-primario), var(--color-primario-oscuro));
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(29, 211, 35, 0.4);
+}
+
+.btn-secondary {
+    background: var(--color-secundario);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #1a252f;
+}
+
+.btn-danger {
+    background: var(--color-peligro);
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+}
+
+.btn-edit {
+    background: var(--color-advertencia);
+    color: var(--color-texto);
+}
+
+.btn-edit:hover {
+    background: #e0a800;
+}
+
+/* ===== LISTA DE MOTOS ===== */
+.motos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.moto-card {
+    background: white;
+    border: 1px solid var(--color-borde);
+    border-radius: 12px;
+    padding: 2rem;
+    border-left: 6px solid var(--color-primario);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.moto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.moto-marca {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-secundario);
+}
+
+.moto-modelo {
+    font-size: 1.1rem;
+    color: var(--color-primario);
+    margin-bottom: 0.5rem;
+}
+
+.moto-precio {
+    font-size: 1.3rem;
+    color: var(--color-exito);
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background-color: var(--color-secundario);
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 1rem;
+    margin-top: auto;
+    border-top: 4px solid var(--color-primario);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+    }
+    .btn {
+        width: 100%;
+    }
+    .logo {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 2rem;
+    }
+    .slogan {
+        font-size: 1rem;
+    }
+}
+8
